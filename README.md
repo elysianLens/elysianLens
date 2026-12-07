@@ -13,10 +13,15 @@ Currently learning, building projects, and improving my problem-solving skills.
 - **Tools:** GitHub, VS Code, Vite, Phaser, Firebase
 - **Database:** MySQL
 
-### Featured Project
+### Featured Projects
+
+**[Keydot](https://keydot.web.app)** 
+A browser-based typing practice and multiplayer racing game inspired by Monkeytype
+Built with JavaScript and Firebase.
 
 **[SPACE-SURVIVOR](https://space-survivor-4c65b.web.app)** 
-A browser-based space survival asteroid shooting game built with JavaScript and Phaser.
+A browser-based space survival asteroid shooting game 
+Built with JavaScript and Phaser.
 
 ### Current Focus
 
