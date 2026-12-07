@@ -16,10 +16,10 @@ Currently learning, building projects, and improving my problem-solving skills.
 ### Featured Projects
 
 **[Keydot](https://keydot.web.app)** 
-A browser-based typing practice and multiplayer racing game inspired by Monkeytype
+A browser-based typing practice and multiplayer racing game inspired by Monkeytype.
 
 **[SPACE-SURVIVOR](https://space-survivor-4c65b.web.app)** 
-A browser-based space survival asteroid shooting game 
+A browser-based space survival asteroid shooting game.
 
 ### Current Focus
 
