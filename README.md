@@ -10,7 +10,7 @@ Currently learning, building projects, and improving my problem-solving skills.
 
 - **Languages:** C, JavaScript
 - **Web:** HTML, CSS
-- **Tools:** GitHub, VS Code, Vite, Phaser, Firebase
+- **Tools:** GitHub, VS Code, Vite, Phaser, GSAP, Firebase
 - **Database:** MySQL
 
 ### Featured Projects
